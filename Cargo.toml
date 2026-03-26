@@ -1,0 +1,11 @@
+[package]
+name = "wows-extract"
+version = "0.1.0"
+edition = "2021"
+description = "Extract files from World of Warships .idx/.pkg archives with correct output paths"
+license = "MIT"
+repository = "https://github.com/Monstrofil/wows-extract"
+
+[dependencies]
+wowsunpack = { git = "https://github.com/landaire/wows-toolkit", default-features = false, features = ["vfs"] }
+glob = "0.3"
